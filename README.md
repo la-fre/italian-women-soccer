@@ -30,8 +30,6 @@ python3 scripts/build_ics.py
 
 On the web (calendar.google.com, also from a phone in "Desktop site" mode): **Other calendars → + → From URL**, paste a feed URL. Do it once per feed. In the Android app: Settings → the calendar → enable "Sync".
 
-Google ignores colours set inside a subscribed feed, which is why Italy's matches have their own feed: give it the **Peacock** colour from the calendar's settings in Google Calendar. Apple Calendar picks up the colour from the feed.
-
 Google refreshes subscribed feeds roughly every 8–24 hours, so changes are not instant.
 
 Event text in the calendar is in Italian; everything else in this repo is in English.
