@@ -1,32 +1,37 @@
-# Calcio femminile italiano – feed calendario
+# Italian women's football – calendar feeds
 
-Feed iCalendar con le partite di vertice del calcio femminile italiano (Serie A Women, Coppa Italia, Supercoppa, coppe europee delle italiane, Nazionale) e dove vederle in diretta.
+iCalendar feeds with top-level Italian women's football matches (Serie A Women, Coppa Italia, Supercoppa, Italian clubs in Europe, the national team) plus every match of the FIFA Women's World Cup 2027, each with where to watch it live for free.
 
-**Feed:** `https://la-fre.github.io/italian-women-soccer/calendar.ics`
+| Feed | URL | Contents |
+|---|---|---|
+| Main | `https://la-fre.github.io/italian-women-soccer/calendar.ics` | All published matches except Italy's |
+| Italy | `https://la-fre.github.io/italian-women-soccer/italia.ics` | Italy women's national team matches |
 
-## Come funziona
+Overview of published and pending matches: `https://la-fre.github.io/italian-women-soccer/`
 
-- `data/matches.json`: i dati, ognuno con fonte, stato dell'orario e stato del canale.
-- `scripts/build_ics.py`: convalida i dati e genera `docs/calendar.ics` e `docs/index.html` (solo libreria standard di Python).
-- `CLAUDE.md`: istruzioni per l'agente che aggiorna i dati ogni giorno.
-- GitHub Pages pubblica la cartella `docs/` del branch `main`.
+## Publication rule
 
-Rigenerare a mano:
+A match is published only when its date, kick-off time and live broadcaster are confirmed and watching it is free for the user: free platforms (including free-account ones) or subscriptions the user already has (`publish_access` in `data/matches.json`). Other matches are tracked as pending until confirmed.
+
+## Layout
+
+- `data/matches.json`: tracked matches, each with sources and confirmation status.
+- `scripts/build_ics.py`: validates the data and generates `docs/calendar.ics`, `docs/italia.ics` and `docs/index.html` (Python standard library only).
+- `CLAUDE.md`: instructions for the agent that updates the data daily.
+- GitHub Pages serves `docs/` from `main`.
+
+Rebuild locally:
 
 ```sh
 python3 scripts/build_ics.py
 ```
 
-## Iscriversi da Google Calendar
+## Subscribing in Google Calendar
 
-Dal web (calendar.google.com, anche da telefono in modalità "Sito desktop"): **Altri calendari → + → Da URL**, incolla il link del feed. Sull'app Android poi: Impostazioni → il calendario → attiva "Sincronizza".
+On the web (calendar.google.com, also from a phone in "Desktop site" mode): **Other calendars → + → From URL**, paste a feed URL. Do it once per feed. In the Android app: Settings → the calendar → enable "Sync".
 
-Google rilegge i feed ogni 8–24 ore circa, quindi le modifiche non arrivano subito.
+Google ignores colours set inside a subscribed feed, which is why Italy's matches have their own feed: give it the **Peacock** colour from the calendar's settings in Google Calendar. Apple Calendar picks up the colour from the feed.
 
-## Titoli degli eventi
+Google refreshes subscribed feeds roughly every 8–24 hours, so changes are not instant.
 
-`Casa–Trasferta · Competizione · Canale`, con queste diciture quando il canale non è noto:
-- `canale da confermare`: palinsesto non ancora uscito
-- `nessuna diretta annunciata`: la fonte ufficiale non indica dirette
-- `(probabile)`: dedotto da una regola o prassi, non ancora ufficiale
-- `[orario provv.]`: orario non ancora ufficiale
+Event text in the calendar is in Italian; everything else in this repo is in English.

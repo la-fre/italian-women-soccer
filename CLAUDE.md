@@ -1,47 +1,65 @@
-# Istruzioni per l'agente che aggiorna il calendario
+# Instructions for the agent that updates the calendar
 
-Questo repo pubblica un feed iCalendar (`docs/calendar.ics`, servito da GitHub Pages) con le partite di vertice del calcio femminile italiano e dove vederle in diretta. Il feed viene letto da Google Calendar: quello che scrivi qui finisce nel calendario di una persona, quindi **l'accuratezza viene prima della completezza**.
+This repo publishes iCalendar feeds (served by GitHub Pages from `docs/`) with top-level Italian women's football matches and where to watch them live. The feeds are subscribed to in Google Calendar: whatever you write ends up in a real person's calendar, so **accuracy comes before completeness**.
 
-## Ambito
+All code, comments, commit messages and documentation in this repo are in **English**. The only Italian text is the event text the build script renders for the calendar.
 
-Includi:
-- Serie A Women (tutte le partite)
-- Coppa Italia Women dagli ottavi in poi
+## Scope
+
+Track:
+- Serie A Women (all matches)
+- Coppa Italia Women, round of 16 onwards
 - Supercoppa Women
 - Serie A Women's Cup
-- UEFA Women's Champions League: partite delle squadre italiane
-- UEFA Women's Europa Cup: partite delle squadre italiane
-- Nazionale femminile maggiore (ufficiali e amichevoli)
+- UEFA Women's Champions League: matches of Italian clubs
+- UEFA Women's Europa Cup: matches of Italian clubs
+- Italy women's national team (competitive matches and friendlies), competition `Italy Women`
+- **FIFA Women's World Cup 2027: every match, not only Italy's**, competition `FIFA Women's World Cup`
 
-Orizzonte: dalle partite di oggi fino a circa 6 settimane avanti. Le partite già giocate restano nel file: non cancellarle.
+Horizon: from today to about 6 weeks ahead. Exception: World Cup 2027 matches can be tracked as soon as their schedule is known. Never delete matches that have already been played.
 
-## Piattaforme di interesse
+## Publication rule
 
-La persona guarda **gratis** (RaiPlay/Rai, DAZN con solo account, FIFA+ (dentro DAZN, gratis con account), UEFA.tv (gratis con registrazione), YouTube/siti dei club, altre piattaforme gratuite con registrazione) oppure con gli abbonamenti che ha già: **Disney+, Prime Video, Sky Go**.
+A match appears in a feed **only when all of these are confirmed**:
+1. date
+2. kick-off time (`time_status: "confirmed"`)
+3. live broadcaster (`broadcast_status: "confirmed"`, non-empty `broadcast`)
+4. watching it costs the user nothing extra (`access` listed in `publish_access` in the JSON)
 
-UEFA.tv e FIFA+ trasmettono in diretta solo dove nessuna emittente locale ha i diritti, quindi spesso non in Italia. Indicali come canale solo se una fonte dice che la partita è visibile **in Italia** su quella piattaforma. Riporta comunque il canale qualunque esso sia; nel campo `access` usa `free` se è gratis, `subscription` se serve un abbonamento, `unknown` se non è chiaro.
+The build script enforces this. Keep tracking matches that do not qualify yet: they stay in the JSON and are listed as "pending" on `docs/index.html`. Your job is to move them to confirmed as official information appears.
 
-## Regole sui dati (obbligatorie)
+## Access values
 
-1. **Ogni partita deve avere almeno una fonte** (`sources`) che riporti data e orario. Preferisci fonti ufficiali: figc.it (news e circolari Divisione Serie A Femminile), uefa.com, siti dei club. Poi testate sportive affidabili.
-2. **Non inventare mai un canale.** Se non è annunciato: `broadcast: []` e `broadcast_status: "none_announced"` (la fonte ufficiale non ne indica) oppure `"unknown"` (non c'è ancora un palinsesto). Usa `"probable"` solo per una regola esplicita e stabile (es. "tutta la Serie A Women è su DAZN") o per una prassi consolidata, e spiega il motivo in `notes`.
-3. **Orario:** `time_status: "confirmed"` solo con una fonte ufficiale o con più fonti concordi; altrimenti `"provisional"`.
-4. **`id` stabili:** non cambiare mai l'`id` di una partita già presente, anche se cambiano data o orario. Formato: `competizione-stagione-turno-casa-trasferta`, minuscole e trattini (es. `seriea-2627-g11-inter-juventus`).
-5. `kickoff` in ISO 8601 con fuso italiano: `+01:00` in inverno, `+02:00` con l'ora legale.
-6. Se una partita viene rinviata a data da destinarsi, lasciala con i dati attuali e scrivilo in `notes`. Se viene annullata, rimuovila.
-7. Aggiorna `updated_at` (data di oggi) solo se hai cambiato qualcosa.
+- `free`: free to watch, with at most a free account. Examples: Rai/RaiPlay, DAZN Freemium, FIFA+ (inside DAZN, free account), UEFA.tv (free sign-up), club YouTube channels or websites, any other platform that only needs a free account.
+- `included`: covered by subscriptions the user already has: **Disney+, Prime Video, Sky Go**.
+- `paid`: needs a subscription or purchase the user does not have.
+- `unknown`: not verified.
 
-## Procedura a ogni esecuzione
+Only set `free` or `included` when a source confirms the match is watchable **in Italy** on that platform under those terms. UEFA.tv and FIFA+ only stream live where no local broadcaster holds the rights, so they are often unavailable in Italy: never assume them.
 
-1. Leggi `data/matches.json`.
-2. Cerca sul web: programmazione e circolari della Serie A Women e della Coppa Italia, palinsesti "dove vederla", calendario UWCL delle italiane, impegni della Nazionale. Concentrati su ciò che manca o è da confermare (canali `unknown`/`probable`, orari `provisional`) e sulle prossime settimane.
-3. Modifica `data/matches.json` seguendo le regole sopra.
-4. Esegui `python3 scripts/build_ics.py`. Se fallisce, correggi i dati finché passa. Non modificare lo script per far passare dati sbagliati.
-5. Se ci sono modifiche, fai commit su `main` con un messaggio che elenca cosa è cambiato (es. `Aggiorna: canale Inter-Juventus (Rai 2), orari 12ª giornata`) e push. Se non è cambiato nulla, non fare commit.
-6. Alla fine riassumi in poche righe cosa hai aggiunto o cambiato, oppure scrivi "nessuna novità".
+## Data rules (mandatory)
 
-## Cosa non fare
+1. **Every match needs at least one source** (`sources`) stating its date and time. Prefer official sources: figc.it (Women's Serie A Division news and circulars), uefa.com, fifa.com, club websites. Then reliable sports media.
+2. **Never invent a broadcaster.** If none is announced: `broadcast: []` with `broadcast_status: "none_announced"` (the official source lists none) or `"unknown"` (no schedule yet). Use `"probable"` only for an explicit, stable rule or an established practice, and explain it in `notes`. Probable matches are not published.
+3. **Kick-off:** `time_status: "confirmed"` only with an official source or several consistent ones; otherwise `"provisional"`.
+4. **Stable ids:** never change the `id` of an existing match, even if its date or time changes. Format: `competition-season-round-home-away`, lowercase with hyphens (e.g. `seriea-2627-g11-inter-juventus`, `wwc-2027-gs-italy-brazil`).
+5. `kickoff` is ISO 8601 with a UTC offset. Any correct offset works, so you can copy the local time from the source: e.g. `+01:00` for Italian winter time, `+02:00` for Italian summer time, `-03:00` for Brasília time.
+6. Italy's matches: write the team as `Italy` in `home`/`away`; the build script routes them to `italia.ics`.
+7. `stage` is display text shown in the calendar: write it in Italian (e.g. `Ottavi di finale`, `Fase a gironi – Gruppo B`). `notes` are internal: write them in English.
+8. Postponed to a date to be decided: keep the match and say so in `notes`. Cancelled: remove it.
+9. Update `updated_at` (today's date) only if you changed something.
 
-- Non toccare `scripts/` né la struttura del JSON, salvo richiesta esplicita della persona.
-- Non aggiungere file oltre a quelli generati da `build_ics.py`.
-- Non fare force-push e non riscrivere la storia.
+## Procedure for each run
+
+1. Read `data/matches.json`.
+2. Search the web: Serie A Women and Coppa Italia schedules and circulars, "dove vederla" broadcast guides, Italian clubs' UWCL fixtures, national team fixtures, World Cup 2027 schedule and Italian broadcasters. Focus on pending matches (missing broadcaster, provisional time, unverified access) and the coming weeks.
+3. Edit `data/matches.json` following the rules above.
+4. Run `python3 scripts/build_ics.py`. If it fails, fix the data until it passes. Never edit the script to let bad data through.
+5. If anything changed, commit to `main` with a message listing the changes (e.g. `Update: Inter-Juventus broadcaster (Rai 2), round 12 kick-off times`) and push. If nothing changed, do not commit.
+6. Finish with a short summary of what you added or changed, including matches newly published to the feeds, or "no changes".
+
+## Do not
+
+- Edit `scripts/` or the JSON structure unless the user explicitly asks.
+- Add files other than those generated by `build_ics.py`.
+- Force-push or rewrite history.

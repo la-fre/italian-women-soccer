@@ -1,132 +1,59 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//la-fre//italian-women-soccer//IT
+PRODID:-//la-fre//italian-women-soccer//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Calcio femminile italiano
-X-WR-CALDESC:Partite di vertice del calcio femminile italiano con canali di
-  diretta
+X-WR-CALNAME:Calcio femminile
+X-WR-CALDESC:Calcio femminile di vertice\, solo partite con diretta gratuit
+ a confermata
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:ci-2627-ottavi-frosinone-juventus@la-fre.github.io
-DTSTAMP:20261218T224926Z
+DTSTAMP:20261218T230143Z
 DTSTART:20261220T113000Z
 DTEND:20261220T133000Z
 SUMMARY:Frosinone–Juventus · Coppa Italia W · Teleuniverso\, Juventus P
  lay\, YouTube Juventus
 DESCRIPTION:Coppa Italia Women – Ottavi di finale\nDiretta: Teleuniverso\
- , Juventus Play\, YouTube Juventus\nOrario confermato\nFonti: https://www.
- figc.it/it/serie-a-women/news/domenica-gli-ottavi-di-finale-in-campo-tutte
- -le-big-roma-di-scena-a-bologna-juventus-allo-stirpe-di-frosinone-tin0iv07
+ , Juventus Play\, YouTube Juventus\nFonti: https://www.figc.it/it/serie-a-
+ women/news/domenica-gli-ottavi-di-finale-in-campo-tutte-le-big-roma-di-sce
+ na-a-bologna-juventus-allo-stirpe-di-frosinone-tin0iv07
 LOCATION:Stadio Benito Stirpe\, Frosinone
 END:VEVENT
 BEGIN:VEVENT
 UID:ci-2627-ottavi-genoa-fiorentina@la-fre.github.io
-DTSTAMP:20261218T224926Z
+DTSTAMP:20261218T230143Z
 DTSTART:20261220T113000Z
 DTEND:20261220T133000Z
 SUMMARY:Genoa–Fiorentina · Coppa Italia W · YouTube Genoa
 DESCRIPTION:Coppa Italia Women – Ottavi di finale\nDiretta: YouTube Genoa
- \nOrario confermato\nFonti: https://www.figc.it/it/serie-a-women/news/dome
- nica-gli-ottavi-di-finale-in-campo-tutte-le-big-roma-di-scena-a-bologna-ju
- ventus-allo-stirpe-di-frosinone-tin0iv07
+ \nFonti: https://www.figc.it/it/serie-a-women/news/domenica-gli-ottavi-di-
+ finale-in-campo-tutte-le-big-roma-di-scena-a-bologna-juventus-allo-stirpe-
+ di-frosinone-tin0iv07
 END:VEVENT
 BEGIN:VEVENT
 UID:ci-2627-ottavi-ternana-napoli@la-fre.github.io
-DTSTAMP:20261218T224926Z
+DTSTAMP:20261218T230143Z
 DTSTART:20261220T113000Z
 DTEND:20261220T133000Z
 SUMMARY:Ternana Women–Napoli Women · Coppa Italia W · Umbria 82 (stream
  ing e YouTube)
 DESCRIPTION:Coppa Italia Women – Ottavi di finale\nDiretta: Umbria 82 (st
- reaming e YouTube)\nOrario confermato\nFonti: https://www.figc.it/it/serie
- -a-women/news/domenica-gli-ottavi-di-finale-in-campo-tutte-le-big-roma-di-
- scena-a-bologna-juventus-allo-stirpe-di-frosinone-tin0iv07
-END:VEVENT
-BEGIN:VEVENT
-UID:ci-2627-ottavi-parma-milan@la-fre.github.io
-DTSTAMP:20261218T224926Z
-DTSTART:20261220T133000Z
-DTEND:20261220T153000Z
-SUMMARY:Parma–Milan · Coppa Italia W · nessuna diretta annunciata
-DESCRIPTION:Coppa Italia Women – Ottavi di finale\nDiretta: nessuna diret
- ta annunciata\nOrario confermato\nFonti: https://www.figc.it/it/serie-a-wo
- men/news/domenica-gli-ottavi-di-finale-in-campo-tutte-le-big-roma-di-scena
- -a-bologna-juventus-allo-stirpe-di-frosinone-tin0iv07
-LOCATION:Stadio Ennio Tardini\, Parma
-END:VEVENT
-BEGIN:VEVENT
-UID:ci-2627-ottavi-como1907-lazio@la-fre.github.io
-DTSTAMP:20261218T224926Z
-DTSTART:20261220T133000Z
-DTEND:20261220T153000Z
-SUMMARY:Como 1907–Lazio · Coppa Italia W · Como TV\, Lazio Style TV
-DESCRIPTION:Coppa Italia Women – Ottavi di finale\nDiretta: Como TV\, Laz
- io Style TV\nOrario confermato\nFonti: https://www.figc.it/it/serie-a-wome
- n/news/domenica-gli-ottavi-di-finale-in-campo-tutte-le-big-roma-di-scena-a
- -bologna-juventus-allo-stirpe-di-frosinone-tin0iv07
-END:VEVENT
-BEGIN:VEVENT
-UID:ci-2627-ottavi-sassuolo-comowomen@la-fre.github.io
-DTSTAMP:20261218T224926Z
-DTSTART:20261220T133000Z
-DTEND:20261220T153000Z
-SUMMARY:Sassuolo–Como Women · Coppa Italia W · nessuna diretta annuncia
- ta
-DESCRIPTION:Coppa Italia Women – Ottavi di finale\nDiretta: nessuna diret
- ta annunciata\nOrario confermato\nFonti: https://www.figc.it/it/serie-a-wo
- men/news/domenica-gli-ottavi-di-finale-in-campo-tutte-le-big-roma-di-scena
- -a-bologna-juventus-allo-stirpe-di-frosinone-tin0iv07
-END:VEVENT
-BEGIN:VEVENT
-UID:ci-2627-ottavi-cesena-inter@la-fre.github.io
-DTSTAMP:20261218T224926Z
-DTSTART:20261220T133000Z
-DTEND:20261220T153000Z
-SUMMARY:Cesena–Inter · Coppa Italia W · nessuna diretta annunciata
-DESCRIPTION:Coppa Italia Women – Ottavi di finale\nDiretta: nessuna diret
- ta annunciata\nOrario confermato\nFonti: https://www.figc.it/it/serie-a-wo
- men/news/domenica-gli-ottavi-di-finale-in-campo-tutte-le-big-roma-di-scena
- -a-bologna-juventus-allo-stirpe-di-frosinone-tin0iv07
-END:VEVENT
-BEGIN:VEVENT
-UID:ci-2627-ottavi-bologna-roma@la-fre.github.io
-DTSTAMP:20261218T224926Z
-DTSTART:20261220T140000Z
-DTEND:20261220T160000Z
-SUMMARY:Bologna–Roma · Coppa Italia W · YouTube Roma
-DESCRIPTION:Coppa Italia Women – Ottavi di finale\nDiretta: YouTube Roma\
- nOrario confermato\nFonti: https://www.figc.it/it/serie-a-women/news/domen
+ reaming e YouTube)\nFonti: https://www.figc.it/it/serie-a-women/news/domen
  ica-gli-ottavi-di-finale-in-campo-tutte-le-big-roma-di-scena-a-bologna-juv
  entus-allo-stirpe-di-frosinone-tin0iv07
 END:VEVENT
 BEGIN:VEVENT
-UID:supercoppa-2027-roma-juventus@la-fre.github.io
-DTSTAMP:20261218T224926Z
-DTSTART:20270110T140000Z
-DTEND:20270110T160000Z
-SUMMARY:Roma–Juventus · Supercoppa W · Rai 2 / RaiPlay\, Sky Sport / Sk
- y Go (probabile)
-DESCRIPTION:Supercoppa Women – Finale\nDiretta: Rai 2 / RaiPlay\, Sky Spo
- rt / Sky Go (probabile)\nOrario confermato\nCanali dedotti dalle edizioni 
- precedenti\; non ancora ufficiali.\nFonti: https://www.tuttomercatoweb.com
- /calcio-femminile/supercoppa-women-1500-biglietti-venduti-prime-2301665
-LOCATION:Stadio Erasmo Iacovone\, Taranto
-END:VEVENT
-BEGIN:VEVENT
-UID:seriea-2627-g10-ternana-roma@la-fre.github.io
-DTSTAMP:20261218T224926Z
-DTSTART:20270116T140000Z
-DTEND:20270116T160000Z
-SUMMARY:Ternana Women–Roma · Serie A W · DAZN (gratis con account) [ora
- rio provv.]
-DESCRIPTION:Serie A Women – 10ª giornata\nDiretta: DAZN (gratis con acco
- unt)\nOrario provvisorio\nTutta la Serie A Women è su DAZN in modalità F
- reemium\; orario in attesa della circolare ufficiale.\nFonti: https://www.
- calciomercato.com/partita/ternana-femminile-roma/b4ReYUVM6oj4vE30yg9sM htt
- ps://www.oasport.it/2026/09/dove-vedere-in-tv-la-serie-a-di-calcio-femmini
- le-2026-2027-la-guida-ai-canali/
+UID:ci-2627-ottavi-bologna-roma@la-fre.github.io
+DTSTAMP:20261218T230143Z
+DTSTART:20261220T140000Z
+DTEND:20261220T160000Z
+SUMMARY:Bologna–Roma · Coppa Italia W · YouTube Roma
+DESCRIPTION:Coppa Italia Women – Ottavi di finale\nDiretta: YouTube Roma\
+ nFonti: https://www.figc.it/it/serie-a-women/news/domenica-gli-ottavi-di-f
+ inale-in-campo-tutte-le-big-roma-di-scena-a-bologna-juventus-allo-stirpe-d
+ i-frosinone-tin0iv07
 END:VEVENT
 END:VCALENDAR

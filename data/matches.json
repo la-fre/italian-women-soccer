@@ -1,5 +1,9 @@
 {
   "updated_at": "2026-12-18",
+  "publish_access": [
+    "free",
+    "included"
+  ],
   "matches": [
     {
       "id": "ci-2627-ottavi-frosinone-juventus",
@@ -10,10 +14,16 @@
       "kickoff": "2026-12-20T12:30:00+01:00",
       "time_status": "confirmed",
       "venue": "Stadio Benito Stirpe, Frosinone",
-      "broadcast": ["Teleuniverso", "Juventus Play", "YouTube Juventus"],
+      "broadcast": [
+        "Teleuniverso",
+        "Juventus Play",
+        "YouTube Juventus"
+      ],
       "broadcast_status": "confirmed",
       "access": "free",
-      "sources": ["https://www.figc.it/it/serie-a-women/news/domenica-gli-ottavi-di-finale-in-campo-tutte-le-big-roma-di-scena-a-bologna-juventus-allo-stirpe-di-frosinone-tin0iv07"]
+      "sources": [
+        "https://www.figc.it/it/serie-a-women/news/domenica-gli-ottavi-di-finale-in-campo-tutte-le-big-roma-di-scena-a-bologna-juventus-allo-stirpe-di-frosinone-tin0iv07"
+      ]
     },
     {
       "id": "ci-2627-ottavi-genoa-fiorentina",
@@ -24,10 +34,14 @@
       "kickoff": "2026-12-20T12:30:00+01:00",
       "time_status": "confirmed",
       "venue": "",
-      "broadcast": ["YouTube Genoa"],
+      "broadcast": [
+        "YouTube Genoa"
+      ],
       "broadcast_status": "confirmed",
       "access": "free",
-      "sources": ["https://www.figc.it/it/serie-a-women/news/domenica-gli-ottavi-di-finale-in-campo-tutte-le-big-roma-di-scena-a-bologna-juventus-allo-stirpe-di-frosinone-tin0iv07"]
+      "sources": [
+        "https://www.figc.it/it/serie-a-women/news/domenica-gli-ottavi-di-finale-in-campo-tutte-le-big-roma-di-scena-a-bologna-juventus-allo-stirpe-di-frosinone-tin0iv07"
+      ]
     },
     {
       "id": "ci-2627-ottavi-ternana-napoli",
@@ -38,10 +52,14 @@
       "kickoff": "2026-12-20T12:30:00+01:00",
       "time_status": "confirmed",
       "venue": "",
-      "broadcast": ["Umbria 82 (streaming e YouTube)"],
+      "broadcast": [
+        "Umbria 82 (streaming e YouTube)"
+      ],
       "broadcast_status": "confirmed",
       "access": "free",
-      "sources": ["https://www.figc.it/it/serie-a-women/news/domenica-gli-ottavi-di-finale-in-campo-tutte-le-big-roma-di-scena-a-bologna-juventus-allo-stirpe-di-frosinone-tin0iv07"]
+      "sources": [
+        "https://www.figc.it/it/serie-a-women/news/domenica-gli-ottavi-di-finale-in-campo-tutte-le-big-roma-di-scena-a-bologna-juventus-allo-stirpe-di-frosinone-tin0iv07"
+      ]
     },
     {
       "id": "ci-2627-ottavi-parma-milan",
@@ -55,7 +73,9 @@
       "broadcast": [],
       "broadcast_status": "none_announced",
       "access": "unknown",
-      "sources": ["https://www.figc.it/it/serie-a-women/news/domenica-gli-ottavi-di-finale-in-campo-tutte-le-big-roma-di-scena-a-bologna-juventus-allo-stirpe-di-frosinone-tin0iv07"]
+      "sources": [
+        "https://www.figc.it/it/serie-a-women/news/domenica-gli-ottavi-di-finale-in-campo-tutte-le-big-roma-di-scena-a-bologna-juventus-allo-stirpe-di-frosinone-tin0iv07"
+      ]
     },
     {
       "id": "ci-2627-ottavi-como1907-lazio",
@@ -66,10 +86,16 @@
       "kickoff": "2026-12-20T14:30:00+01:00",
       "time_status": "confirmed",
       "venue": "",
-      "broadcast": ["Como TV", "Lazio Style TV"],
+      "broadcast": [
+        "Como TV",
+        "Lazio Style TV"
+      ],
       "broadcast_status": "confirmed",
       "access": "unknown",
-      "sources": ["https://www.figc.it/it/serie-a-women/news/domenica-gli-ottavi-di-finale-in-campo-tutte-le-big-roma-di-scena-a-bologna-juventus-allo-stirpe-di-frosinone-tin0iv07"]
+      "sources": [
+        "https://www.figc.it/it/serie-a-women/news/domenica-gli-ottavi-di-finale-in-campo-tutte-le-big-roma-di-scena-a-bologna-juventus-allo-stirpe-di-frosinone-tin0iv07"
+      ],
+      "notes": "Como TV and Lazio Style TV: free access not verified."
     },
     {
       "id": "ci-2627-ottavi-sassuolo-comowomen",
@@ -83,7 +109,9 @@
       "broadcast": [],
       "broadcast_status": "none_announced",
       "access": "unknown",
-      "sources": ["https://www.figc.it/it/serie-a-women/news/domenica-gli-ottavi-di-finale-in-campo-tutte-le-big-roma-di-scena-a-bologna-juventus-allo-stirpe-di-frosinone-tin0iv07"]
+      "sources": [
+        "https://www.figc.it/it/serie-a-women/news/domenica-gli-ottavi-di-finale-in-campo-tutte-le-big-roma-di-scena-a-bologna-juventus-allo-stirpe-di-frosinone-tin0iv07"
+      ]
     },
     {
       "id": "ci-2627-ottavi-cesena-inter",
@@ -97,7 +125,9 @@
       "broadcast": [],
       "broadcast_status": "none_announced",
       "access": "unknown",
-      "sources": ["https://www.figc.it/it/serie-a-women/news/domenica-gli-ottavi-di-finale-in-campo-tutte-le-big-roma-di-scena-a-bologna-juventus-allo-stirpe-di-frosinone-tin0iv07"]
+      "sources": [
+        "https://www.figc.it/it/serie-a-women/news/domenica-gli-ottavi-di-finale-in-campo-tutte-le-big-roma-di-scena-a-bologna-juventus-allo-stirpe-di-frosinone-tin0iv07"
+      ]
     },
     {
       "id": "ci-2627-ottavi-bologna-roma",
@@ -108,10 +138,14 @@
       "kickoff": "2026-12-20T15:00:00+01:00",
       "time_status": "confirmed",
       "venue": "",
-      "broadcast": ["YouTube Roma"],
+      "broadcast": [
+        "YouTube Roma"
+      ],
       "broadcast_status": "confirmed",
       "access": "free",
-      "sources": ["https://www.figc.it/it/serie-a-women/news/domenica-gli-ottavi-di-finale-in-campo-tutte-le-big-roma-di-scena-a-bologna-juventus-allo-stirpe-di-frosinone-tin0iv07"]
+      "sources": [
+        "https://www.figc.it/it/serie-a-women/news/domenica-gli-ottavi-di-finale-in-campo-tutte-le-big-roma-di-scena-a-bologna-juventus-allo-stirpe-di-frosinone-tin0iv07"
+      ]
     },
     {
       "id": "supercoppa-2027-roma-juventus",
@@ -122,11 +156,16 @@
       "kickoff": "2027-01-10T15:00:00+01:00",
       "time_status": "confirmed",
       "venue": "Stadio Erasmo Iacovone, Taranto",
-      "broadcast": ["Rai 2 / RaiPlay", "Sky Sport / Sky Go"],
+      "broadcast": [
+        "Rai 2 / RaiPlay",
+        "Sky Sport / Sky Go"
+      ],
       "broadcast_status": "probable",
       "access": "free",
-      "notes": "Canali dedotti dalle edizioni precedenti; non ancora ufficiali.",
-      "sources": ["https://www.tuttomercatoweb.com/calcio-femminile/supercoppa-women-1500-biglietti-venduti-prime-2301665"]
+      "notes": "Broadcasters inferred from previous editions (Rai 2/RaiPlay + Sky); not official yet.",
+      "sources": [
+        "https://www.tuttomercatoweb.com/calcio-femminile/supercoppa-women-1500-biglietti-venduti-prime-2301665"
+      ]
     },
     {
       "id": "seriea-2627-g10-ternana-roma",
@@ -137,11 +176,16 @@
       "kickoff": "2027-01-16T15:00:00+01:00",
       "time_status": "provisional",
       "venue": "",
-      "broadcast": ["DAZN (gratis con account)"],
+      "broadcast": [
+        "DAZN (gratis con account)"
+      ],
       "broadcast_status": "confirmed",
       "access": "free",
-      "notes": "Tutta la Serie A Women è su DAZN in modalità Freemium; orario in attesa della circolare ufficiale.",
-      "sources": ["https://www.calciomercato.com/partita/ternana-femminile-roma/b4ReYUVM6oj4vE30yg9sM", "https://www.oasport.it/2026/09/dove-vedere-in-tv-la-serie-a-di-calcio-femminile-2026-2027-la-guida-ai-canali/"]
+      "notes": "All Serie A Women matches are on DAZN Freemium (free account). Kick-off awaiting the official schedule circular.",
+      "sources": [
+        "https://www.calciomercato.com/partita/ternana-femminile-roma/b4ReYUVM6oj4vE30yg9sM",
+        "https://www.oasport.it/2026/09/dove-vedere-in-tv-la-serie-a-di-calcio-femminile-2026-2027-la-guida-ai-canali/"
+      ]
     }
   ]
 }
