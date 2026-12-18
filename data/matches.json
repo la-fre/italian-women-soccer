@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-19",
   "publish_access": [
     "free",
     "included"
@@ -157,13 +157,16 @@
       "time_status": "confirmed",
       "venue": "Stadio Erasmo Iacovone, Taranto",
       "broadcast": [
-        "Rai 2 / RaiPlay",
-        "Sky Sport / Sky Go"
+        "Rai 2",
+        "RaiPlay",
+        "Sky Sport",
+        "NOW"
       ],
-      "broadcast_status": "probable",
+      "broadcast_status": "confirmed",
       "access": "free",
-      "notes": "Broadcasters inferred from previous editions (Rai 2/RaiPlay + Sky); not official yet.",
+      "notes": "Official FIGC release: Rai 2 and Sky Sport on TV, streaming on RaiPlay and NOW. Free via Rai 2/RaiPlay.",
       "sources": [
+        "https://www.figc.it/it/nazionali/news/italia-finlandia-e-la-supercoppa-women-taranto-capitale-del-calcio-femminile-soncin-entusiasmo-travolgente-cappelletti-un-evento-unico-nlmv7yeu",
         "https://www.tuttomercatoweb.com/calcio-femminile/supercoppa-women-1500-biglietti-venduti-prime-2301665"
       ]
     },
@@ -186,6 +189,1222 @@
         "https://www.calciomercato.com/partita/ternana-femminile-roma/b4ReYUVM6oj4vE30yg9sM",
         "https://www.oasport.it/2026/09/dove-vedere-in-tv-la-serie-a-di-calcio-femminile-2026-2027-la-guida-ai-canali/"
       ]
+    },
+    {
+      "id": "wwc-2027-gs-brazil-newzealand",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo A",
+      "home": "Brazil",
+      "away": "New Zealand",
+      "kickoff": "2027-06-24T16:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Estádio do Maracanã, Rio de Janeiro",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3."
+    },
+    {
+      "id": "wwc-2027-gs-northkorea-aut-slv-winner",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo A",
+      "home": "North Korea",
+      "away": "Austria/El Salvador",
+      "kickoff": "2027-06-25T20:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Arena Fonte Nova, Salvador",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3. Placeholder team = play-off winner (play-offs 23 Feb-6 Mar 2027); update home/away, keep id."
+    },
+    {
+      "id": "wwc-2027-gs-colombia-denmark",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo B",
+      "home": "Colombia",
+      "away": "Denmark",
+      "kickoff": "2027-06-25T13:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Estádio Nacional Mané Garrincha, Brasília",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3."
+    },
+    {
+      "id": "wwc-2027-gs-england-morocco",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo B",
+      "home": "England",
+      "away": "Morocco",
+      "kickoff": "2027-06-25T16:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Arena Itaquera (Neo Química Arena), São Paulo",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3."
+    },
+    {
+      "id": "wwc-2027-gs-spain-australia",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo C",
+      "home": "Spain",
+      "away": "Australia",
+      "kickoff": "2027-06-26T15:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Estádio Mineirão, Belo Horizonte",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3."
+    },
+    {
+      "id": "wwc-2027-gs-malawi-argentina",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo C",
+      "home": "Malawi",
+      "away": "Argentina",
+      "kickoff": "2027-06-26T18:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Estádio Beira-Rio, Porto Alegre",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3."
+    },
+    {
+      "id": "wwc-2027-gs-italy-ven-rsa-winner",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo D",
+      "home": "Italy",
+      "away": "Venezuela/South Africa",
+      "kickoff": "2027-06-26T12:30:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Arena Castelão, Fortaleza",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3. Placeholder team = play-off winner (play-offs 23 Feb-6 Mar 2027); update home/away, keep id. OASport (2026-12-11) claims Rai/RaiPlay will show all Italy matches; not confirmed officially."
+    },
+    {
+      "id": "wwc-2027-gs-canada-china",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo D",
+      "home": "Canada",
+      "away": "China",
+      "kickoff": "2027-06-26T21:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Estádio do Maracanã, Rio de Janeiro",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3."
+    },
+    {
+      "id": "wwc-2027-gs-germany-hai-gha-winner",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo E",
+      "home": "Germany",
+      "away": "Haiti/Ghana",
+      "kickoff": "2027-06-27T12:30:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Arena de Pernambuco, Recife",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3. Placeholder team = play-off winner (play-offs 23 Feb-6 Mar 2027); update home/away, keep id."
+    },
+    {
+      "id": "wwc-2027-gs-southkorea-norway",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo E",
+      "home": "South Korea",
+      "away": "Norway",
+      "kickoff": "2027-06-27T21:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Estádio Nacional Mané Garrincha, Brasília",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3."
+    },
+    {
+      "id": "wwc-2027-gs-france-iceland",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo F",
+      "home": "France",
+      "away": "Iceland",
+      "kickoff": "2027-06-27T15:30:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Arena Fonte Nova, Salvador",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3."
+    },
+    {
+      "id": "wwc-2027-gs-cameroon-jamaica",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo F",
+      "home": "Cameroon",
+      "away": "Jamaica",
+      "kickoff": "2027-06-27T18:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Arena Itaquera (Neo Química Arena), São Paulo",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3."
+    },
+    {
+      "id": "wwc-2027-gs-netherlands-algeria",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo G",
+      "home": "Netherlands",
+      "away": "Algeria",
+      "kickoff": "2027-06-28T15:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Arena Castelão, Fortaleza",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3."
+    },
+    {
+      "id": "wwc-2027-gs-japan-mexico",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo G",
+      "home": "Japan",
+      "away": "Mexico",
+      "kickoff": "2027-06-28T18:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Estádio Mineirão, Belo Horizonte",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3."
+    },
+    {
+      "id": "wwc-2027-gs-usa-philippines",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo H",
+      "home": "USA",
+      "away": "Philippines",
+      "kickoff": "2027-06-28T21:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Estádio Beira-Rio, Porto Alegre",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3."
+    },
+    {
+      "id": "wwc-2027-gs-ireland-sweden",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo H",
+      "home": "Ireland",
+      "away": "Sweden",
+      "kickoff": "2027-06-29T16:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Arena Fonte Nova, Salvador",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3."
+    },
+    {
+      "id": "wwc-2027-gs-aut-slv-winner-newzealand",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo A",
+      "home": "Austria/El Salvador",
+      "away": "New Zealand",
+      "kickoff": "2027-06-29T13:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Arena de Pernambuco, Recife",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3. Placeholder team = play-off winner (play-offs 23 Feb-6 Mar 2027); update home/away, keep id."
+    },
+    {
+      "id": "wwc-2027-gs-brazil-northkorea",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo A",
+      "home": "Brazil",
+      "away": "North Korea",
+      "kickoff": "2027-06-29T20:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Arena Itaquera (Neo Química Arena), São Paulo",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3."
+    },
+    {
+      "id": "wwc-2027-gs-england-colombia",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo B",
+      "home": "England",
+      "away": "Colombia",
+      "kickoff": "2027-06-30T18:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Estádio Mineirão, Belo Horizonte",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3."
+    },
+    {
+      "id": "wwc-2027-gs-denmark-morocco",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo B",
+      "home": "Denmark",
+      "away": "Morocco",
+      "kickoff": "2027-06-30T15:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Estádio Beira-Rio, Porto Alegre",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3."
+    },
+    {
+      "id": "wwc-2027-gs-argentina-australia",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo C",
+      "home": "Argentina",
+      "away": "Australia",
+      "kickoff": "2027-06-30T21:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Estádio do Maracanã, Rio de Janeiro",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3."
+    },
+    {
+      "id": "wwc-2027-gs-spain-malawi",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo C",
+      "home": "Spain",
+      "away": "Malawi",
+      "kickoff": "2027-07-01T14:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Estádio Nacional Mané Garrincha, Brasília",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3."
+    },
+    {
+      "id": "wwc-2027-gs-ven-rsa-winner-china",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo D",
+      "home": "Venezuela/South Africa",
+      "away": "China",
+      "kickoff": "2027-07-01T20:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Arena de Pernambuco, Recife",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3. Placeholder team = play-off winner (play-offs 23 Feb-6 Mar 2027); update home/away, keep id."
+    },
+    {
+      "id": "wwc-2027-gs-canada-italy",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo D",
+      "home": "Canada",
+      "away": "Italy",
+      "kickoff": "2027-07-01T17:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Arena Itaquera (Neo Química Arena), São Paulo",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3. OASport (2026-12-11) claims Rai/RaiPlay will show all Italy matches; not confirmed officially."
+    },
+    {
+      "id": "wwc-2027-gs-germany-southkorea",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo E",
+      "home": "Germany",
+      "away": "South Korea",
+      "kickoff": "2027-07-02T16:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Arena Castelão, Fortaleza",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3."
+    },
+    {
+      "id": "wwc-2027-gs-norway-hai-gha-winner",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo E",
+      "home": "Norway",
+      "away": "Haiti/Ghana",
+      "kickoff": "2027-07-02T19:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Arena Fonte Nova, Salvador",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3. Placeholder team = play-off winner (play-offs 23 Feb-6 Mar 2027); update home/away, keep id."
+    },
+    {
+      "id": "wwc-2027-gs-jamaica-iceland",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo F",
+      "home": "Jamaica",
+      "away": "Iceland",
+      "kickoff": "2027-07-02T13:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Estádio Mineirão, Belo Horizonte",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3."
+    },
+    {
+      "id": "wwc-2027-gs-france-cameroon",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo F",
+      "home": "France",
+      "away": "Cameroon",
+      "kickoff": "2027-07-03T16:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Estádio Beira-Rio, Porto Alegre",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3."
+    },
+    {
+      "id": "wwc-2027-gs-algeria-mexico",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo G",
+      "home": "Algeria",
+      "away": "Mexico",
+      "kickoff": "2027-07-03T13:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Arena de Pernambuco, Recife",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3."
+    },
+    {
+      "id": "wwc-2027-gs-japan-netherlands",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo G",
+      "home": "Japan",
+      "away": "Netherlands",
+      "kickoff": "2027-07-03T20:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Estádio do Maracanã, Rio de Janeiro",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3."
+    },
+    {
+      "id": "wwc-2027-gs-sweden-philippines",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo H",
+      "home": "Sweden",
+      "away": "Philippines",
+      "kickoff": "2027-07-04T13:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Arena Castelão, Fortaleza",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3."
+    },
+    {
+      "id": "wwc-2027-gs-usa-ireland",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo H",
+      "home": "USA",
+      "away": "Ireland",
+      "kickoff": "2027-07-04T16:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Arena Itaquera (Neo Química Arena), São Paulo",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3."
+    },
+    {
+      "id": "wwc-2027-gs-newzealand-northkorea",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo A",
+      "home": "New Zealand",
+      "away": "North Korea",
+      "kickoff": "2027-07-04T19:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Arena Fonte Nova, Salvador",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3."
+    },
+    {
+      "id": "wwc-2027-gs-aut-slv-winner-brazil",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo A",
+      "home": "Austria/El Salvador",
+      "away": "Brazil",
+      "kickoff": "2027-07-04T19:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Estádio Nacional Mané Garrincha, Brasília",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3. Placeholder team = play-off winner (play-offs 23 Feb-6 Mar 2027); update home/away, keep id."
+    },
+    {
+      "id": "wwc-2027-gs-morocco-colombia",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo B",
+      "home": "Morocco",
+      "away": "Colombia",
+      "kickoff": "2027-07-05T16:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Arena de Pernambuco, Recife",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3."
+    },
+    {
+      "id": "wwc-2027-gs-denmark-england",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo B",
+      "home": "Denmark",
+      "away": "England",
+      "kickoff": "2027-07-05T16:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Estádio do Maracanã, Rio de Janeiro",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3."
+    },
+    {
+      "id": "wwc-2027-gs-argentina-spain",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo C",
+      "home": "Argentina",
+      "away": "Spain",
+      "kickoff": "2027-07-05T19:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Estádio Mineirão, Belo Horizonte",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3."
+    },
+    {
+      "id": "wwc-2027-gs-australia-malawi",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo C",
+      "home": "Australia",
+      "away": "Malawi",
+      "kickoff": "2027-07-05T19:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Estádio Beira-Rio, Porto Alegre",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3."
+    },
+    {
+      "id": "wwc-2027-gs-ven-rsa-winner-canada",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo D",
+      "home": "Venezuela/South Africa",
+      "away": "Canada",
+      "kickoff": "2027-07-06T20:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Arena Castelão, Fortaleza",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3. Placeholder team = play-off winner (play-offs 23 Feb-6 Mar 2027); update home/away, keep id."
+    },
+    {
+      "id": "wwc-2027-gs-china-italy",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo D",
+      "home": "China",
+      "away": "Italy",
+      "kickoff": "2027-07-06T20:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Estádio Nacional Mané Garrincha, Brasília",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3. OASport (2026-12-11) claims Rai/RaiPlay will show all Italy matches; not confirmed officially."
+    },
+    {
+      "id": "wwc-2027-gs-hai-gha-winner-southkorea",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo E",
+      "home": "Haiti/Ghana",
+      "away": "South Korea",
+      "kickoff": "2027-07-07T14:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Arena de Pernambuco, Recife",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3. Placeholder team = play-off winner (play-offs 23 Feb-6 Mar 2027); update home/away, keep id."
+    },
+    {
+      "id": "wwc-2027-gs-norway-germany",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo E",
+      "home": "Norway",
+      "away": "Germany",
+      "kickoff": "2027-07-07T14:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Estádio Mineirão, Belo Horizonte",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3."
+    },
+    {
+      "id": "wwc-2027-gs-iceland-cameroon",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo F",
+      "home": "Iceland",
+      "away": "Cameroon",
+      "kickoff": "2027-07-07T17:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Arena Fonte Nova, Salvador",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3."
+    },
+    {
+      "id": "wwc-2027-gs-jamaica-france",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo F",
+      "home": "Jamaica",
+      "away": "France",
+      "kickoff": "2027-07-07T17:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Estádio do Maracanã, Rio de Janeiro",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3."
+    },
+    {
+      "id": "wwc-2027-gs-mexico-netherlands",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo G",
+      "home": "Mexico",
+      "away": "Netherlands",
+      "kickoff": "2027-07-08T16:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Arena Castelão, Fortaleza",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3."
+    },
+    {
+      "id": "wwc-2027-gs-algeria-japan",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo G",
+      "home": "Algeria",
+      "away": "Japan",
+      "kickoff": "2027-07-08T16:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Arena Itaquera (Neo Química Arena), São Paulo",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3."
+    },
+    {
+      "id": "wwc-2027-gs-sweden-usa",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo H",
+      "home": "Sweden",
+      "away": "USA",
+      "kickoff": "2027-07-08T21:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Estádio Nacional Mané Garrincha, Brasília",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3."
+    },
+    {
+      "id": "wwc-2027-gs-philippines-ireland",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Fase a gironi – Gruppo H",
+      "home": "Philippines",
+      "away": "Ireland",
+      "kickoff": "2027-07-08T21:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Estádio Beira-Rio, Porto Alegre",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3."
+    },
+    {
+      "id": "wwc-2027-r16-m49",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Ottavi di finale (partita 49)",
+      "home": "1ª Gruppo A",
+      "away": "2ª Gruppo B",
+      "kickoff": "2027-07-10T20:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Arena Castelão, Fortaleza",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3. Teams to be decided; update home/away, keep id."
+    },
+    {
+      "id": "wwc-2027-r16-m50",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Ottavi di finale (partita 50)",
+      "home": "1ª Gruppo C",
+      "away": "2ª Gruppo D",
+      "kickoff": "2027-07-10T16:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Arena de Pernambuco, Recife",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3. Teams to be decided; update home/away, keep id."
+    },
+    {
+      "id": "wwc-2027-r16-m51",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Ottavi di finale (partita 51)",
+      "home": "1ª Gruppo B",
+      "away": "2ª Gruppo A",
+      "kickoff": "2027-07-11T13:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Estádio Mineirão, Belo Horizonte",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3. Teams to be decided; update home/away, keep id."
+    },
+    {
+      "id": "wwc-2027-r16-m52",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Ottavi di finale (partita 52)",
+      "home": "1ª Gruppo D",
+      "away": "2ª Gruppo C",
+      "kickoff": "2027-07-11T17:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Arena Itaquera (Neo Química Arena), São Paulo",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3. Teams to be decided; update home/away, keep id."
+    },
+    {
+      "id": "wwc-2027-r16-m53",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Ottavi di finale (partita 53)",
+      "home": "1ª Gruppo E",
+      "away": "2ª Gruppo F",
+      "kickoff": "2027-07-12T16:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Estádio Beira-Rio, Porto Alegre",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3. Teams to be decided; update home/away, keep id."
+    },
+    {
+      "id": "wwc-2027-r16-m54",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Ottavi di finale (partita 54)",
+      "home": "1ª Gruppo G",
+      "away": "2ª Gruppo H",
+      "kickoff": "2027-07-12T20:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Arena Fonte Nova, Salvador",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3. Teams to be decided; update home/away, keep id."
+    },
+    {
+      "id": "wwc-2027-r16-m55",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Ottavi di finale (partita 55)",
+      "home": "1ª Gruppo F",
+      "away": "2ª Gruppo E",
+      "kickoff": "2027-07-13T14:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Arena Castelão, Fortaleza",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3. Teams to be decided; update home/away, keep id."
+    },
+    {
+      "id": "wwc-2027-r16-m56",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Ottavi di finale (partita 56)",
+      "home": "1ª Gruppo H",
+      "away": "2ª Gruppo G",
+      "kickoff": "2027-07-13T18:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Estádio Nacional Mané Garrincha, Brasília",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3. Teams to be decided; update home/away, keep id."
+    },
+    {
+      "id": "wwc-2027-qf-m57",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Quarti di finale (partita 57)",
+      "home": "Vincente partita 49",
+      "away": "Vincente partita 50",
+      "kickoff": "2027-07-16T20:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Estádio Mineirão, Belo Horizonte",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3. Teams to be decided; update home/away, keep id."
+    },
+    {
+      "id": "wwc-2027-qf-m58",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Quarti di finale (partita 58)",
+      "home": "Vincente partita 53",
+      "away": "Vincente partita 54",
+      "kickoff": "2027-07-16T16:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Estádio do Maracanã, Rio de Janeiro",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3. Teams to be decided; update home/away, keep id."
+    },
+    {
+      "id": "wwc-2027-qf-m59",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Quarti di finale (partita 59)",
+      "home": "Vincente partita 51",
+      "away": "Vincente partita 52",
+      "kickoff": "2027-07-17T17:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Arena Castelão, Fortaleza",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3. Teams to be decided; update home/away, keep id."
+    },
+    {
+      "id": "wwc-2027-qf-m60",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Quarti di finale (partita 60)",
+      "home": "Vincente partita 55",
+      "away": "Vincente partita 56",
+      "kickoff": "2027-07-17T13:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Arena Itaquera (Neo Química Arena), São Paulo",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3. Teams to be decided; update home/away, keep id."
+    },
+    {
+      "id": "wwc-2027-sf-m61",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Semifinale (partita 61)",
+      "home": "Vincente partita 57",
+      "away": "Vincente partita 58",
+      "kickoff": "2027-07-20T16:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Arena Itaquera (Neo Química Arena), São Paulo",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3. Teams to be decided; update home/away, keep id."
+    },
+    {
+      "id": "wwc-2027-sf-m62",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Semifinale (partita 62)",
+      "home": "Vincente partita 59",
+      "away": "Vincente partita 60",
+      "kickoff": "2027-07-21T16:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Estádio do Maracanã, Rio de Janeiro",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3. Teams to be decided; update home/away, keep id."
+    },
+    {
+      "id": "wwc-2027-3rd-m63",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Finale 3º posto (partita 63)",
+      "home": "Perdente partita 61",
+      "away": "Perdente partita 62",
+      "kickoff": "2027-07-24T16:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Arena Itaquera (Neo Química Arena), São Paulo",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3. Teams to be decided; update home/away, keep id."
+    },
+    {
+      "id": "wwc-2027-final-m64",
+      "competition": "FIFA Women's World Cup",
+      "stage": "Finale (partita 64)",
+      "home": "Vincente partita 61",
+      "away": "Vincente partita 62",
+      "kickoff": "2027-07-25T16:00:00-03:00",
+      "time_status": "confirmed",
+      "venue": "Estádio do Maracanã, Rio de Janeiro",
+      "broadcast": [],
+      "broadcast_status": "unknown",
+      "access": "unknown",
+      "sources": [
+        "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://sport.sky.it/calcio/femminile/2026/12/12/mondiali-calcio-femminile-2027-calendario-partite-italia",
+        "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      ],
+      "notes": "No Italian broadcaster announced yet (Netflix holds US rights only). Kick-off: Netflix schedule (ET) and Sky Sport Italia (Italian time) agree; stored in Brasilia time, all venues UTC-3. Teams to be decided; update home/away, keep id."
     }
   ]
 }
