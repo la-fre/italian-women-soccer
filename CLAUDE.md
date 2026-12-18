@@ -43,7 +43,12 @@ Only set `free` or `included` when a source confirms the match is watchable **in
 2. **Never invent a broadcaster.** If none is announced: `broadcast: []` with `broadcast_status: "none_announced"` (the official source lists none) or `"unknown"` (no schedule yet). Use `"probable"` only for an explicit, stable rule or an established practice, and explain it in `notes`. Probable matches are not published.
 3. **Kick-off:** `time_status: "confirmed"` only with an official source or several consistent ones; otherwise `"provisional"`.
 4. **Stable ids:** never change the `id` of an existing match, even if its date or time changes. Format: `competition-season-round-home-away`, lowercase with hyphens (e.g. `seriea-2627-g11-inter-juventus`, `wwc-2027-gs-italy-brazil`).
-5. `kickoff` is ISO 8601 with a UTC offset. Any correct offset works, so you can copy the local time from the source: e.g. `+01:00` for Italian winter time, `+02:00` for Italian summer time, `-03:00` for Brasília time.
+5. `kickoff` is ISO 8601 with a UTC offset, and **the offset must match the time zone of the time you copied**. The build script converts it to UTC and calendar apps show it in Italian time, with daylight saving applied automatically.
+   - Check which zone the source uses. Italian media usually give Italian time even for matches abroad; FIFA/UEFA pages and foreign media often give local venue time.
+   - Italian time: `+01:00` (winter, CET) or `+02:00` (summer, CEST, from the last Sunday of March to the last Sunday of October).
+   - Brazil (World Cup 2027): Brasília time is `-03:00` all year (no daylight saving); some host cities may use a different zone, so check the venue.
+   - Example: 16:00 in Rio on 2027-06-26 → `2027-06-26T16:00:00-03:00` → shown as 21:00 in Italy.
+   - When a source gives both local and Italian time, check that they agree before saving.
 6. Italy's matches: write the team as `Italy` in `home`/`away`; the build script routes them to `italia.ics`.
 7. `stage` is display text shown in the calendar: write it in Italian (e.g. `Ottavi di finale`, `Fase a gironi – Gruppo B`). `notes` are internal: write them in English.
 8. Postponed to a date to be decided: keep the match and say so in `notes`. Cancelled: remove it.
