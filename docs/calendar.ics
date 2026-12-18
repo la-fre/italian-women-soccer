@@ -11,11 +11,10 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:ci-2627-ottavi-frosinone-juventus@la-fre.github.io
-DTSTAMP:20261218T230143Z
+DTSTAMP:20261218T232610Z
 DTSTART:20261220T113000Z
 DTEND:20261220T133000Z
-SUMMARY:Frosinone–Juventus · Coppa Italia W · Teleuniverso\, Juventus P
- lay\, YouTube Juventus
+SUMMARY:Frosinone–Juventus · Coppa Italia W
 DESCRIPTION:Coppa Italia Women – Ottavi di finale\nDiretta: Teleuniverso\
  , Juventus Play\, YouTube Juventus\nFonti: https://www.figc.it/it/serie-a-
  women/news/domenica-gli-ottavi-di-finale-in-campo-tutte-le-big-roma-di-sce
@@ -24,10 +23,10 @@ LOCATION:Stadio Benito Stirpe\, Frosinone
 END:VEVENT
 BEGIN:VEVENT
 UID:ci-2627-ottavi-genoa-fiorentina@la-fre.github.io
-DTSTAMP:20261218T230143Z
+DTSTAMP:20261218T232610Z
 DTSTART:20261220T113000Z
 DTEND:20261220T133000Z
-SUMMARY:Genoa–Fiorentina · Coppa Italia W · YouTube Genoa
+SUMMARY:Genoa–Fiorentina · Coppa Italia W
 DESCRIPTION:Coppa Italia Women – Ottavi di finale\nDiretta: YouTube Genoa
  \nFonti: https://www.figc.it/it/serie-a-women/news/domenica-gli-ottavi-di-
  finale-in-campo-tutte-le-big-roma-di-scena-a-bologna-juventus-allo-stirpe-
@@ -35,11 +34,10 @@ DESCRIPTION:Coppa Italia Women – Ottavi di finale\nDiretta: YouTube Genoa
 END:VEVENT
 BEGIN:VEVENT
 UID:ci-2627-ottavi-ternana-napoli@la-fre.github.io
-DTSTAMP:20261218T230143Z
+DTSTAMP:20261218T232610Z
 DTSTART:20261220T113000Z
 DTEND:20261220T133000Z
-SUMMARY:Ternana Women–Napoli Women · Coppa Italia W · Umbria 82 (stream
- ing e YouTube)
+SUMMARY:Ternana Women–Napoli Women · Coppa Italia W
 DESCRIPTION:Coppa Italia Women – Ottavi di finale\nDiretta: Umbria 82 (st
  reaming e YouTube)\nFonti: https://www.figc.it/it/serie-a-women/news/domen
  ica-gli-ottavi-di-finale-in-campo-tutte-le-big-roma-di-scena-a-bologna-juv
@@ -47,10 +45,10 @@ DESCRIPTION:Coppa Italia Women – Ottavi di finale\nDiretta: Umbria 82 (st
 END:VEVENT
 BEGIN:VEVENT
 UID:ci-2627-ottavi-bologna-roma@la-fre.github.io
-DTSTAMP:20261218T230143Z
+DTSTAMP:20261218T232610Z
 DTSTART:20261220T140000Z
 DTEND:20261220T160000Z
-SUMMARY:Bologna–Roma · Coppa Italia W · YouTube Roma
+SUMMARY:Bologna–Roma · Coppa Italia W
 DESCRIPTION:Coppa Italia Women – Ottavi di finale\nDiretta: YouTube Roma\
  nFonti: https://www.figc.it/it/serie-a-women/news/domenica-gli-ottavi-di-f
  inale-in-campo-tutte-le-big-roma-di-scena-a-bologna-juventus-allo-stirpe-d

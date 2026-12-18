@@ -147,7 +147,7 @@ def utc(dt):
 
 def summary(m):
     short = SHORT_NAMES.get(m["competition"], m["competition"])
-    return f"{m['home']}–{m['away']} · {short} · {', '.join(m['broadcast'])}"
+    return f"{m['home']}–{m['away']} · {short}"
 
 
 def build_ics(matches, name, desc, now, color=None):
