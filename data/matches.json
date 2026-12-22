@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-22",
   "publish_access": [
     "free",
     "included"
@@ -176,18 +176,323 @@
       "stage": "10ª giornata",
       "home": "Ternana Women",
       "away": "Roma",
-      "kickoff": "2027-01-16T15:00:00+01:00",
-      "time_status": "provisional",
+      "kickoff": "2027-01-17T12:30:00+01:00",
+      "time_status": "confirmed",
       "venue": "",
       "broadcast": [
         "DAZN (gratis con account)"
       ],
       "broadcast_status": "confirmed",
       "access": "free",
-      "notes": "All Serie A Women matches are on DAZN Freemium (free account). Kick-off awaiting the official schedule circular.",
+      "notes": "Official FIGC schedule (22 Dec 2026): Sunday 17 Jan 12:30. FIGC: all Serie A Women matches live on DAZN Freemium (free account).",
       "sources": [
+        "https://www.figc.it/it/serie-a-women/news/date-e-orari-della-10-e-dell11-giornata-lazio-milan-la-prima-partita-del-2027-dz5j0qje",
         "https://www.calciomercato.com/partita/ternana-femminile-roma/b4ReYUVM6oj4vE30yg9sM",
         "https://www.oasport.it/2026/09/dove-vedere-in-tv-la-serie-a-di-calcio-femminile-2026-2027-la-guida-ai-canali/"
+      ]
+    },
+    {
+      "id": "seriea-2627-g10-lazio-milan",
+      "competition": "Serie A Women",
+      "stage": "10ª giornata",
+      "home": "Lazio",
+      "away": "Milan",
+      "kickoff": "2027-01-16T12:30:00+01:00",
+      "time_status": "confirmed",
+      "venue": "",
+      "broadcast": [
+        "DAZN (gratis con account)"
+      ],
+      "broadcast_status": "confirmed",
+      "access": "free",
+      "notes": "Official FIGC schedule (22 Dec 2026). FIGC: all Serie A Women matches live on DAZN Freemium (free account).",
+      "sources": [
+        "https://www.figc.it/it/serie-a-women/news/date-e-orari-della-10-e-dell11-giornata-lazio-milan-la-prima-partita-del-2027-dz5j0qje",
+        "https://www.oasport.it/2026/09/dove-vedere-in-tv-la-serie-a-di-calcio-femminile-2026-2027-la-guida-ai-canali/"
+      ]
+    },
+    {
+      "id": "seriea-2627-g10-parma-juventus",
+      "competition": "Serie A Women",
+      "stage": "10ª giornata",
+      "home": "Parma",
+      "away": "Juventus",
+      "kickoff": "2027-01-16T15:00:00+01:00",
+      "time_status": "confirmed",
+      "venue": "",
+      "broadcast": [
+        "DAZN (gratis con account)"
+      ],
+      "broadcast_status": "confirmed",
+      "access": "free",
+      "notes": "Official FIGC schedule (22 Dec 2026). FIGC: all Serie A Women matches live on DAZN Freemium (free account).",
+      "sources": [
+        "https://www.figc.it/it/serie-a-women/news/date-e-orari-della-10-e-dell11-giornata-lazio-milan-la-prima-partita-del-2027-dz5j0qje",
+        "https://www.oasport.it/2026/09/dove-vedere-in-tv-la-serie-a-di-calcio-femminile-2026-2027-la-guida-ai-canali/"
+      ]
+    },
+    {
+      "id": "seriea-2627-g10-comowomen-sassuolo",
+      "competition": "Serie A Women",
+      "stage": "10ª giornata",
+      "home": "Como Women",
+      "away": "Sassuolo",
+      "kickoff": "2027-01-16T15:00:00+01:00",
+      "time_status": "confirmed",
+      "venue": "",
+      "broadcast": [
+        "DAZN (gratis con account)"
+      ],
+      "broadcast_status": "confirmed",
+      "access": "free",
+      "notes": "Official FIGC schedule (22 Dec 2026). FIGC: all Serie A Women matches live on DAZN Freemium (free account).",
+      "sources": [
+        "https://www.figc.it/it/serie-a-women/news/date-e-orari-della-10-e-dell11-giornata-lazio-milan-la-prima-partita-del-2027-dz5j0qje",
+        "https://www.oasport.it/2026/09/dove-vedere-in-tv-la-serie-a-di-calcio-femminile-2026-2027-la-guida-ai-canali/"
+      ]
+    },
+    {
+      "id": "seriea-2627-g10-inter-como1907",
+      "competition": "Serie A Women",
+      "stage": "10ª giornata",
+      "home": "Inter",
+      "away": "Como 1907",
+      "kickoff": "2027-01-16T18:00:00+01:00",
+      "time_status": "confirmed",
+      "venue": "",
+      "broadcast": [
+        "DAZN (gratis con account)",
+        "Rai Sport",
+        "RaiPlay"
+      ],
+      "broadcast_status": "confirmed",
+      "access": "free",
+      "notes": "Official FIGC schedule (22 Dec 2026). FIGC: all Serie A Women matches live on DAZN Freemium (free account). Also on Rai Sport/RaiPlay per FIGC.",
+      "sources": [
+        "https://www.figc.it/it/serie-a-women/news/date-e-orari-della-10-e-dell11-giornata-lazio-milan-la-prima-partita-del-2027-dz5j0qje",
+        "https://www.oasport.it/2026/09/dove-vedere-in-tv-la-serie-a-di-calcio-femminile-2026-2027-la-guida-ai-canali/"
+      ]
+    },
+    {
+      "id": "seriea-2627-g10-fiorentina-napoli",
+      "competition": "Serie A Women",
+      "stage": "10ª giornata",
+      "home": "Fiorentina",
+      "away": "Napoli Women",
+      "kickoff": "2027-01-17T15:00:00+01:00",
+      "time_status": "confirmed",
+      "venue": "",
+      "broadcast": [
+        "DAZN (gratis con account)"
+      ],
+      "broadcast_status": "confirmed",
+      "access": "free",
+      "notes": "Official FIGC schedule (22 Dec 2026). FIGC: all Serie A Women matches live on DAZN Freemium (free account).",
+      "sources": [
+        "https://www.figc.it/it/serie-a-women/news/date-e-orari-della-10-e-dell11-giornata-lazio-milan-la-prima-partita-del-2027-dz5j0qje",
+        "https://www.oasport.it/2026/09/dove-vedere-in-tv-la-serie-a-di-calcio-femminile-2026-2027-la-guida-ai-canali/"
+      ]
+    },
+    {
+      "id": "seriea-2627-g11-napoli-comowomen",
+      "competition": "Serie A Women",
+      "stage": "11ª giornata",
+      "home": "Napoli Women",
+      "away": "Como Women",
+      "kickoff": "2027-01-23T15:00:00+01:00",
+      "time_status": "confirmed",
+      "venue": "",
+      "broadcast": [
+        "DAZN (gratis con account)",
+        "Rai Sport",
+        "RaiPlay"
+      ],
+      "broadcast_status": "confirmed",
+      "access": "free",
+      "notes": "Official FIGC schedule (22 Dec 2026). FIGC: all Serie A Women matches live on DAZN Freemium (free account). Also on Rai Sport/RaiPlay per FIGC.",
+      "sources": [
+        "https://www.figc.it/it/serie-a-women/news/date-e-orari-della-10-e-dell11-giornata-lazio-milan-la-prima-partita-del-2027-dz5j0qje",
+        "https://www.oasport.it/2026/09/dove-vedere-in-tv-la-serie-a-di-calcio-femminile-2026-2027-la-guida-ai-canali/"
+      ]
+    },
+    {
+      "id": "seriea-2627-g11-milan-parma",
+      "competition": "Serie A Women",
+      "stage": "11ª giornata",
+      "home": "Milan",
+      "away": "Parma",
+      "kickoff": "2027-01-23T18:00:00+01:00",
+      "time_status": "confirmed",
+      "venue": "",
+      "broadcast": [
+        "DAZN (gratis con account)"
+      ],
+      "broadcast_status": "confirmed",
+      "access": "free",
+      "notes": "Official FIGC schedule (22 Dec 2026). FIGC: all Serie A Women matches live on DAZN Freemium (free account).",
+      "sources": [
+        "https://www.figc.it/it/serie-a-women/news/date-e-orari-della-10-e-dell11-giornata-lazio-milan-la-prima-partita-del-2027-dz5j0qje",
+        "https://www.oasport.it/2026/09/dove-vedere-in-tv-la-serie-a-di-calcio-femminile-2026-2027-la-guida-ai-canali/"
+      ]
+    },
+    {
+      "id": "seriea-2627-g11-como1907-lazio",
+      "competition": "Serie A Women",
+      "stage": "11ª giornata",
+      "home": "Como 1907",
+      "away": "Lazio",
+      "kickoff": "2027-01-24T12:30:00+01:00",
+      "time_status": "confirmed",
+      "venue": "",
+      "broadcast": [
+        "DAZN (gratis con account)"
+      ],
+      "broadcast_status": "confirmed",
+      "access": "free",
+      "notes": "Official FIGC schedule (22 Dec 2026). FIGC: all Serie A Women matches live on DAZN Freemium (free account). FIGC match line lists no channel, but the same release states every match is on DAZN Freemium.",
+      "sources": [
+        "https://www.figc.it/it/serie-a-women/news/date-e-orari-della-10-e-dell11-giornata-lazio-milan-la-prima-partita-del-2027-dz5j0qje",
+        "https://www.oasport.it/2026/09/dove-vedere-in-tv-la-serie-a-di-calcio-femminile-2026-2027-la-guida-ai-canali/"
+      ]
+    },
+    {
+      "id": "seriea-2627-g11-juventus-ternana",
+      "competition": "Serie A Women",
+      "stage": "11ª giornata",
+      "home": "Juventus",
+      "away": "Ternana Women",
+      "kickoff": "2027-01-24T12:30:00+01:00",
+      "time_status": "confirmed",
+      "venue": "",
+      "broadcast": [
+        "DAZN (gratis con account)"
+      ],
+      "broadcast_status": "confirmed",
+      "access": "free",
+      "notes": "Official FIGC schedule (22 Dec 2026). FIGC: all Serie A Women matches live on DAZN Freemium (free account).",
+      "sources": [
+        "https://www.figc.it/it/serie-a-women/news/date-e-orari-della-10-e-dell11-giornata-lazio-milan-la-prima-partita-del-2027-dz5j0qje",
+        "https://www.oasport.it/2026/09/dove-vedere-in-tv-la-serie-a-di-calcio-femminile-2026-2027-la-guida-ai-canali/"
+      ]
+    },
+    {
+      "id": "seriea-2627-g11-sassuolo-inter",
+      "competition": "Serie A Women",
+      "stage": "11ª giornata",
+      "home": "Sassuolo",
+      "away": "Inter",
+      "kickoff": "2027-01-24T15:00:00+01:00",
+      "time_status": "confirmed",
+      "venue": "",
+      "broadcast": [
+        "DAZN (gratis con account)"
+      ],
+      "broadcast_status": "confirmed",
+      "access": "free",
+      "notes": "Official FIGC schedule (22 Dec 2026). FIGC: all Serie A Women matches live on DAZN Freemium (free account).",
+      "sources": [
+        "https://www.figc.it/it/serie-a-women/news/date-e-orari-della-10-e-dell11-giornata-lazio-milan-la-prima-partita-del-2027-dz5j0qje",
+        "https://www.oasport.it/2026/09/dove-vedere-in-tv-la-serie-a-di-calcio-femminile-2026-2027-la-guida-ai-canali/"
+      ]
+    },
+    {
+      "id": "seriea-2627-g11-roma-fiorentina",
+      "competition": "Serie A Women",
+      "stage": "11ª giornata",
+      "home": "Roma",
+      "away": "Fiorentina",
+      "kickoff": "2027-01-24T18:00:00+01:00",
+      "time_status": "confirmed",
+      "venue": "",
+      "broadcast": [
+        "DAZN (gratis con account)"
+      ],
+      "broadcast_status": "confirmed",
+      "access": "free",
+      "notes": "Official FIGC schedule (22 Dec 2026). FIGC: all Serie A Women matches live on DAZN Freemium (free account).",
+      "sources": [
+        "https://www.figc.it/it/serie-a-women/news/date-e-orari-della-10-e-dell11-giornata-lazio-milan-la-prima-partita-del-2027-dz5j0qje",
+        "https://www.oasport.it/2026/09/dove-vedere-in-tv-la-serie-a-di-calcio-femminile-2026-2027-la-guida-ai-canali/"
+      ]
+    },
+    {
+      "id": "ci-2627-quarti-andata-milan-juventus",
+      "competition": "Coppa Italia Women",
+      "stage": "Quarti di finale – Andata",
+      "home": "Milan",
+      "away": "Juventus",
+      "kickoff": "2027-01-19T18:00:00+01:00",
+      "time_status": "confirmed",
+      "venue": "",
+      "broadcast": [
+        "Sky Sport",
+        "NOW"
+      ],
+      "broadcast_status": "confirmed",
+      "access": "included",
+      "notes": "Official FIGC release (22 Dec 2026): all quarter-final first legs live on Sky Sport, streaming on NOW. Included via Sky Go (Sky Sport channels stream live on Sky Go). Return legs 16-18 Feb 2027.",
+      "sources": [
+        "https://www.figc.it/it/serie-a-women/news/date-e-orari-dellandata-dei-quarti-di-finale-si-parte-martedi-19-gennaio-con-milan-juventus-mercoledi-20-le-altre-tre-sfide-diretta-su-sky-sport-e-now-nacj58bc"
+      ]
+    },
+    {
+      "id": "ci-2627-quarti-andata-sassuolo-roma",
+      "competition": "Coppa Italia Women",
+      "stage": "Quarti di finale – Andata",
+      "home": "Sassuolo",
+      "away": "Roma",
+      "kickoff": "2027-01-20T18:00:00+01:00",
+      "time_status": "confirmed",
+      "venue": "",
+      "broadcast": [
+        "Sky Sport",
+        "NOW"
+      ],
+      "broadcast_status": "confirmed",
+      "access": "included",
+      "notes": "Official FIGC release (22 Dec 2026): all quarter-final first legs live on Sky Sport, streaming on NOW. Included via Sky Go (Sky Sport channels stream live on Sky Go). Return legs 16-18 Feb 2027.",
+      "sources": [
+        "https://www.figc.it/it/serie-a-women/news/date-e-orari-dellandata-dei-quarti-di-finale-si-parte-martedi-19-gennaio-con-milan-juventus-mercoledi-20-le-altre-tre-sfide-diretta-su-sky-sport-e-now-nacj58bc"
+      ]
+    },
+    {
+      "id": "ci-2627-quarti-andata-ternana-inter",
+      "competition": "Coppa Italia Women",
+      "stage": "Quarti di finale – Andata",
+      "home": "Ternana Women",
+      "away": "Inter",
+      "kickoff": "2027-01-20T18:00:00+01:00",
+      "time_status": "confirmed",
+      "venue": "",
+      "broadcast": [
+        "Sky Sport",
+        "NOW"
+      ],
+      "broadcast_status": "confirmed",
+      "access": "included",
+      "notes": "Official FIGC release (22 Dec 2026): all quarter-final first legs live on Sky Sport, streaming on NOW. Included via Sky Go (Sky Sport channels stream live on Sky Go). Return legs 16-18 Feb 2027.",
+      "sources": [
+        "https://www.figc.it/it/serie-a-women/news/date-e-orari-dellandata-dei-quarti-di-finale-si-parte-martedi-19-gennaio-con-milan-juventus-mercoledi-20-le-altre-tre-sfide-diretta-su-sky-sport-e-now-nacj58bc"
+      ]
+    },
+    {
+      "id": "ci-2627-quarti-andata-lazio-fiorentina",
+      "competition": "Coppa Italia Women",
+      "stage": "Quarti di finale – Andata",
+      "home": "Lazio",
+      "away": "Fiorentina",
+      "kickoff": "2027-01-20T20:30:00+01:00",
+      "time_status": "confirmed",
+      "venue": "",
+      "broadcast": [
+        "Sky Sport",
+        "NOW"
+      ],
+      "broadcast_status": "confirmed",
+      "access": "included",
+      "notes": "Official FIGC release (22 Dec 2026): all quarter-final first legs live on Sky Sport, streaming on NOW. Included via Sky Go (Sky Sport channels stream live on Sky Go). Return legs 16-18 Feb 2027.",
+      "sources": [
+        "https://www.figc.it/it/serie-a-women/news/date-e-orari-dellandata-dei-quarti-di-finale-si-parte-martedi-19-gennaio-con-milan-juventus-mercoledi-20-le-altre-tre-sfide-diretta-su-sky-sport-e-now-nacj58bc"
       ]
     },
     {

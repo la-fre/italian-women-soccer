@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:ci-2627-ottavi-frosinone-juventus@la-fre.github.io
-DTSTAMP:20261218T233439Z
+DTSTAMP:20261222T175939Z
 DTSTART:20261220T113000Z
 DTEND:20261220T133000Z
 SUMMARY:Frosinone–Juventus · Coppa Italia W
@@ -23,7 +23,7 @@ LOCATION:Stadio Benito Stirpe\, Frosinone
 END:VEVENT
 BEGIN:VEVENT
 UID:ci-2627-ottavi-genoa-fiorentina@la-fre.github.io
-DTSTAMP:20261218T233439Z
+DTSTAMP:20261222T175939Z
 DTSTART:20261220T113000Z
 DTEND:20261220T133000Z
 SUMMARY:Genoa–Fiorentina · Coppa Italia W
@@ -34,7 +34,7 @@ DESCRIPTION:Coppa Italia Women – Ottavi di finale\nDiretta: YouTube Genoa
 END:VEVENT
 BEGIN:VEVENT
 UID:ci-2627-ottavi-ternana-napoli@la-fre.github.io
-DTSTAMP:20261218T233439Z
+DTSTAMP:20261222T175939Z
 DTSTART:20261220T113000Z
 DTEND:20261220T133000Z
 SUMMARY:Ternana Women–Napoli Women · Coppa Italia W
@@ -45,7 +45,7 @@ DESCRIPTION:Coppa Italia Women – Ottavi di finale\nDiretta: Umbria 82 (st
 END:VEVENT
 BEGIN:VEVENT
 UID:ci-2627-ottavi-bologna-roma@la-fre.github.io
-DTSTAMP:20261218T233439Z
+DTSTAMP:20261222T175939Z
 DTSTART:20261220T140000Z
 DTEND:20261220T160000Z
 SUMMARY:Bologna–Roma · Coppa Italia W
@@ -56,7 +56,7 @@ DESCRIPTION:Coppa Italia Women – Ottavi di finale\nDiretta: YouTube Roma\
 END:VEVENT
 BEGIN:VEVENT
 UID:supercoppa-2027-roma-juventus@la-fre.github.io
-DTSTAMP:20261218T233439Z
+DTSTAMP:20261222T175939Z
 DTSTART:20270110T140000Z
 DTEND:20270110T160000Z
 SUMMARY:Roma–Juventus · Supercoppa W
@@ -67,5 +67,198 @@ DESCRIPTION:Supercoppa Women – Finale\nDiretta: Rai 2\, RaiPlay\, Sky Spo
  oweb.com/calcio-femminile/supercoppa-women-1500-biglietti-venduti-prime-23
  01665
 LOCATION:Stadio Erasmo Iacovone\, Taranto
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2627-g10-lazio-milan@la-fre.github.io
+DTSTAMP:20261222T175939Z
+DTSTART:20270116T113000Z
+DTEND:20270116T133000Z
+SUMMARY:Lazio–Milan · Serie A W
+DESCRIPTION:Serie A Women – 10ª giornata\nDiretta: DAZN (gratis con acco
+ unt)\nFonti: https://www.figc.it/it/serie-a-women/news/date-e-orari-della-
+ 10-e-dell11-giornata-lazio-milan-la-prima-partita-del-2027-dz5j0qje https:
+ //www.oasport.it/2026/09/dove-vedere-in-tv-la-serie-a-di-calcio-femminile-
+ 2026-2027-la-guida-ai-canali/
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2627-g10-parma-juventus@la-fre.github.io
+DTSTAMP:20261222T175939Z
+DTSTART:20270116T140000Z
+DTEND:20270116T160000Z
+SUMMARY:Parma–Juventus · Serie A W
+DESCRIPTION:Serie A Women – 10ª giornata\nDiretta: DAZN (gratis con acco
+ unt)\nFonti: https://www.figc.it/it/serie-a-women/news/date-e-orari-della-
+ 10-e-dell11-giornata-lazio-milan-la-prima-partita-del-2027-dz5j0qje https:
+ //www.oasport.it/2026/09/dove-vedere-in-tv-la-serie-a-di-calcio-femminile-
+ 2026-2027-la-guida-ai-canali/
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2627-g10-comowomen-sassuolo@la-fre.github.io
+DTSTAMP:20261222T175939Z
+DTSTART:20270116T140000Z
+DTEND:20270116T160000Z
+SUMMARY:Como Women–Sassuolo · Serie A W
+DESCRIPTION:Serie A Women – 10ª giornata\nDiretta: DAZN (gratis con acco
+ unt)\nFonti: https://www.figc.it/it/serie-a-women/news/date-e-orari-della-
+ 10-e-dell11-giornata-lazio-milan-la-prima-partita-del-2027-dz5j0qje https:
+ //www.oasport.it/2026/09/dove-vedere-in-tv-la-serie-a-di-calcio-femminile-
+ 2026-2027-la-guida-ai-canali/
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2627-g10-inter-como1907@la-fre.github.io
+DTSTAMP:20261222T175939Z
+DTSTART:20270116T170000Z
+DTEND:20270116T190000Z
+SUMMARY:Inter–Como 1907 · Serie A W
+DESCRIPTION:Serie A Women – 10ª giornata\nDiretta: DAZN (gratis con acco
+ unt)\, Rai Sport\, RaiPlay\nFonti: https://www.figc.it/it/serie-a-women/ne
+ ws/date-e-orari-della-10-e-dell11-giornata-lazio-milan-la-prima-partita-de
+ l-2027-dz5j0qje https://www.oasport.it/2026/09/dove-vedere-in-tv-la-serie-
+ a-di-calcio-femminile-2026-2027-la-guida-ai-canali/
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2627-g10-ternana-roma@la-fre.github.io
+DTSTAMP:20261222T175939Z
+DTSTART:20270117T113000Z
+DTEND:20270117T133000Z
+SUMMARY:Ternana Women–Roma · Serie A W
+DESCRIPTION:Serie A Women – 10ª giornata\nDiretta: DAZN (gratis con acco
+ unt)\nFonti: https://www.figc.it/it/serie-a-women/news/date-e-orari-della-
+ 10-e-dell11-giornata-lazio-milan-la-prima-partita-del-2027-dz5j0qje https:
+ //www.calciomercato.com/partita/ternana-femminile-roma/b4ReYUVM6oj4vE30yg9
+ sM https://www.oasport.it/2026/09/dove-vedere-in-tv-la-serie-a-di-calcio-f
+ emminile-2026-2027-la-guida-ai-canali/
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2627-g10-fiorentina-napoli@la-fre.github.io
+DTSTAMP:20261222T175939Z
+DTSTART:20270117T140000Z
+DTEND:20270117T160000Z
+SUMMARY:Fiorentina–Napoli Women · Serie A W
+DESCRIPTION:Serie A Women – 10ª giornata\nDiretta: DAZN (gratis con acco
+ unt)\nFonti: https://www.figc.it/it/serie-a-women/news/date-e-orari-della-
+ 10-e-dell11-giornata-lazio-milan-la-prima-partita-del-2027-dz5j0qje https:
+ //www.oasport.it/2026/09/dove-vedere-in-tv-la-serie-a-di-calcio-femminile-
+ 2026-2027-la-guida-ai-canali/
+END:VEVENT
+BEGIN:VEVENT
+UID:ci-2627-quarti-andata-milan-juventus@la-fre.github.io
+DTSTAMP:20261222T175939Z
+DTSTART:20270119T170000Z
+DTEND:20270119T190000Z
+SUMMARY:Milan–Juventus · Coppa Italia W
+DESCRIPTION:Coppa Italia Women – Quarti di finale – Andata\nDiretta: Sk
+ y Sport\, NOW\nFonti: https://www.figc.it/it/serie-a-women/news/date-e-ora
+ ri-dellandata-dei-quarti-di-finale-si-parte-martedi-19-gennaio-con-milan-j
+ uventus-mercoledi-20-le-altre-tre-sfide-diretta-su-sky-sport-e-now-nacj58b
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:ci-2627-quarti-andata-sassuolo-roma@la-fre.github.io
+DTSTAMP:20261222T175939Z
+DTSTART:20270120T170000Z
+DTEND:20270120T190000Z
+SUMMARY:Sassuolo–Roma · Coppa Italia W
+DESCRIPTION:Coppa Italia Women – Quarti di finale – Andata\nDiretta: Sk
+ y Sport\, NOW\nFonti: https://www.figc.it/it/serie-a-women/news/date-e-ora
+ ri-dellandata-dei-quarti-di-finale-si-parte-martedi-19-gennaio-con-milan-j
+ uventus-mercoledi-20-le-altre-tre-sfide-diretta-su-sky-sport-e-now-nacj58b
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:ci-2627-quarti-andata-ternana-inter@la-fre.github.io
+DTSTAMP:20261222T175939Z
+DTSTART:20270120T170000Z
+DTEND:20270120T190000Z
+SUMMARY:Ternana Women–Inter · Coppa Italia W
+DESCRIPTION:Coppa Italia Women – Quarti di finale – Andata\nDiretta: Sk
+ y Sport\, NOW\nFonti: https://www.figc.it/it/serie-a-women/news/date-e-ora
+ ri-dellandata-dei-quarti-di-finale-si-parte-martedi-19-gennaio-con-milan-j
+ uventus-mercoledi-20-le-altre-tre-sfide-diretta-su-sky-sport-e-now-nacj58b
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:ci-2627-quarti-andata-lazio-fiorentina@la-fre.github.io
+DTSTAMP:20261222T175939Z
+DTSTART:20270120T193000Z
+DTEND:20270120T213000Z
+SUMMARY:Lazio–Fiorentina · Coppa Italia W
+DESCRIPTION:Coppa Italia Women – Quarti di finale – Andata\nDiretta: Sk
+ y Sport\, NOW\nFonti: https://www.figc.it/it/serie-a-women/news/date-e-ora
+ ri-dellandata-dei-quarti-di-finale-si-parte-martedi-19-gennaio-con-milan-j
+ uventus-mercoledi-20-le-altre-tre-sfide-diretta-su-sky-sport-e-now-nacj58b
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2627-g11-napoli-comowomen@la-fre.github.io
+DTSTAMP:20261222T175939Z
+DTSTART:20270123T140000Z
+DTEND:20270123T160000Z
+SUMMARY:Napoli Women–Como Women · Serie A W
+DESCRIPTION:Serie A Women – 11ª giornata\nDiretta: DAZN (gratis con acco
+ unt)\, Rai Sport\, RaiPlay\nFonti: https://www.figc.it/it/serie-a-women/ne
+ ws/date-e-orari-della-10-e-dell11-giornata-lazio-milan-la-prima-partita-de
+ l-2027-dz5j0qje https://www.oasport.it/2026/09/dove-vedere-in-tv-la-serie-
+ a-di-calcio-femminile-2026-2027-la-guida-ai-canali/
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2627-g11-milan-parma@la-fre.github.io
+DTSTAMP:20261222T175939Z
+DTSTART:20270123T170000Z
+DTEND:20270123T190000Z
+SUMMARY:Milan–Parma · Serie A W
+DESCRIPTION:Serie A Women – 11ª giornata\nDiretta: DAZN (gratis con acco
+ unt)\nFonti: https://www.figc.it/it/serie-a-women/news/date-e-orari-della-
+ 10-e-dell11-giornata-lazio-milan-la-prima-partita-del-2027-dz5j0qje https:
+ //www.oasport.it/2026/09/dove-vedere-in-tv-la-serie-a-di-calcio-femminile-
+ 2026-2027-la-guida-ai-canali/
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2627-g11-como1907-lazio@la-fre.github.io
+DTSTAMP:20261222T175939Z
+DTSTART:20270124T113000Z
+DTEND:20270124T133000Z
+SUMMARY:Como 1907–Lazio · Serie A W
+DESCRIPTION:Serie A Women – 11ª giornata\nDiretta: DAZN (gratis con acco
+ unt)\nFonti: https://www.figc.it/it/serie-a-women/news/date-e-orari-della-
+ 10-e-dell11-giornata-lazio-milan-la-prima-partita-del-2027-dz5j0qje https:
+ //www.oasport.it/2026/09/dove-vedere-in-tv-la-serie-a-di-calcio-femminile-
+ 2026-2027-la-guida-ai-canali/
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2627-g11-juventus-ternana@la-fre.github.io
+DTSTAMP:20261222T175939Z
+DTSTART:20270124T113000Z
+DTEND:20270124T133000Z
+SUMMARY:Juventus–Ternana Women · Serie A W
+DESCRIPTION:Serie A Women – 11ª giornata\nDiretta: DAZN (gratis con acco
+ unt)\nFonti: https://www.figc.it/it/serie-a-women/news/date-e-orari-della-
+ 10-e-dell11-giornata-lazio-milan-la-prima-partita-del-2027-dz5j0qje https:
+ //www.oasport.it/2026/09/dove-vedere-in-tv-la-serie-a-di-calcio-femminile-
+ 2026-2027-la-guida-ai-canali/
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2627-g11-sassuolo-inter@la-fre.github.io
+DTSTAMP:20261222T175939Z
+DTSTART:20270124T140000Z
+DTEND:20270124T160000Z
+SUMMARY:Sassuolo–Inter · Serie A W
+DESCRIPTION:Serie A Women – 11ª giornata\nDiretta: DAZN (gratis con acco
+ unt)\nFonti: https://www.figc.it/it/serie-a-women/news/date-e-orari-della-
+ 10-e-dell11-giornata-lazio-milan-la-prima-partita-del-2027-dz5j0qje https:
+ //www.oasport.it/2026/09/dove-vedere-in-tv-la-serie-a-di-calcio-femminile-
+ 2026-2027-la-guida-ai-canali/
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2627-g11-roma-fiorentina@la-fre.github.io
+DTSTAMP:20261222T175939Z
+DTSTART:20270124T170000Z
+DTEND:20270124T190000Z
+SUMMARY:Roma–Fiorentina · Serie A W
+DESCRIPTION:Serie A Women – 11ª giornata\nDiretta: DAZN (gratis con acco
+ unt)\nFonti: https://www.figc.it/it/serie-a-women/news/date-e-orari-della-
+ 10-e-dell11-giornata-lazio-milan-la-prima-partita-del-2027-dz5j0qje https:
+ //www.oasport.it/2026/09/dove-vedere-in-tv-la-serie-a-di-calcio-femminile-
+ 2026-2027-la-guida-ai-canali/
 END:VEVENT
 END:VCALENDAR
